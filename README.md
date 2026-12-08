@@ -851,6 +851,15 @@ deauth_correlator/
 | [SECURITY.md](SECURITY.md) | Reporting a vulnerability — including a result you believe is wrong, which is treated as security-critical. |
 | [CHANGELOG.md](CHANGELOG.md) | Release history. |
 
+## Support
+
+This tool is free, read-only, and runs entirely on your own hardware.
+
+If it saves you time or money, you can [sponsor the work](https://github.com/sponsors/sasha-thecornerspore-dev).
+Sponsorship pays for the code-signing certificates, test hardware and record fees
+behind these tools. It buys no priority support and no influence over the roadmap —
+bug reports and issues get the same attention either way.
+
 ## License
 
 Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
